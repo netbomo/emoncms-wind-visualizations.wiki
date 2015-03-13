@@ -1,7 +1,7 @@
 Welcome to the emoncms-wind-visualizations wiki!
 
-Work in progress but you can try it and give us feedback.
-If you have a problem, create an Issue
+**Work in progress but you can try it and give us feedback.**
+**If you have a problem, create an Issue**
 
 ## Installation
 
